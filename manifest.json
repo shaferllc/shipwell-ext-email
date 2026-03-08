@@ -1,0 +1,6 @@
+{
+  "id": "email",
+  "name": "Email",
+  "version": "1.0.0",
+  "description": "Catch outgoing emails from your app with a local SMTP server."
+}
